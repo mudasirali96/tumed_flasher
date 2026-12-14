@@ -6,7 +6,7 @@
     {
       "chipFamily": "ESP32",
       "parts": [
-        { "path": "TUMED_FINAL_ino_merged.bin", "offset": 0 }
+        { "path": "TUMED_FINAL.ino.merged.bin", "offset": 0 }
       ]
     }
   ]
