@@ -1,0 +1,13 @@
+{
+  "name": "TuMed Smart Pill Dispenser",
+  "version": "1.0.0",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        { "path": "firmware/TUMED_FINAL_ino_merged.bin", "offset": 0 }
+      ]
+    }
+  ]
+}
